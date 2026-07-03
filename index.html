@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M15 50h70M20 50v25m60-25v25M35 50a25 25 0 0125-25 25 25 0 0125 25M50 25V10' fill='none' stroke='%23E91E63' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Setu App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              // Primary Palette
+              vibrantPink: '#E91E63',
+              lightRose: '#F8BBD0',
+              darkMagenta: '#C2185B',
+              offWhite: '#FAFAF8',
+              softCream: '#FFF5F7',
+              palePink: '#FCE4EC',
+              
+              // Text Palette
+              charcoal: '#2D2D2D',
+              mediumGray: '#757575',
+              lightGray: '#BDBDBD',
+
+              // Borders & Dividers
+              softPinkBorder: '#FFCDD2',
+              veryLightPink: '#F5F5F5',
+
+              // Status & Semantic Colors
+              freshGreen: '#4CAF50',
+              darkerGreen: '#388E3C',
+              warmAmber: '#FFA500',
+              softRed: '#E57373',
+              darkerRed: '#E53935',
+              softBlue: '#64B5F6',
+              disabledGray: '#E0E0E0',
+
+              // Channel Colors
+              orchidPurple: '#9C27B0',
+              whatsAppGreen: '#25D366',
+              brightBlue: '#2196F3',
+              coralPink: '#FF6B9D',
+              mintGreen: '#4DB8A8',
+              peachyPink: '#FF8A80',
+              lavenderBlue: '#7C4DFF',
+
+              // Alert Backgrounds
+              veryLightGreen: '#F1F8E9',
+              veryLightAmber: '#FFF3E0',
+              veryLightRed: '#FFEBEE',
+              veryLightBlue: '#E3F2FD',
+            },
+            boxShadow: {
+              'subtle': '0 2px 8px rgba(233, 30, 99, 0.08)',
+              'medium': '0 4px 16px rgba(233, 30, 99, 0.12)', // Card hover shadow
+              'elevated': '0 4px 16px rgba(233, 30, 99, 0.15)', // Elevated card shadow
+              'focus': '0 0 0 3px rgba(233, 30, 99, 0.1)', // Input focus shadow
+              'error': '0 0 0 3px rgba(229, 115, 115, 0.1)', // Input error shadow
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: '0', transform: 'translateY(-10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+            },
+            animation: {
+              'fade-in': 'fade-in 0.3s ease-out forwards',
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-softCream text-charcoal">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

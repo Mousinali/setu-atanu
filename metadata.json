@@ -1,0 +1,5 @@
+{
+  "name": "Setu App",
+  "description": "A centralized portal for managing multi-channel enterprise communications in India, featuring Bulk SMS, WhatsApp Business, Google RCS, and more, powered by the Setu platform and integrated with the Gemini API.",
+  "requestFramePermissions": []
+}
